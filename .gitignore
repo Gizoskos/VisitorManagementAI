@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+
+# Databases
+*.db
+*.sqlite3
+visitor.db
+
+# Logs
+*.log
+logs/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Mypy / Pyright caches
+.mypy_cache/
+.pyright/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+**/docker-compose.override.yml
+
+# Security / keys
+*.pem
+*.key
+
+# Compiled C extensions
+*.so
+*.dylib
+*.dll
+
+# Misc
+.cache/
+
+# Ignore local script outputs (add if you create such files)
+*.pid
+
+# Keep migrations tracked; ignore compiled artifacts
+# (If you generate migrations you want to commit them; do not ignore alembic/)
+
+# End of file
